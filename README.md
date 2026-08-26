@@ -6,7 +6,7 @@ Debian tabanlı sunucumda Wazuh Agent entegrasyonu, tehdit simülasyonu, log tri
 ## LAB ADIMLARI
 
 1. **Wazuh Agent Kurulumu ve Doğrulama**
-   * * GPG anahtarı ekleme ve depo yapılandırması.
+   * GPG anahtarı ekleme ve depo yapılandırması.
    * wazuh-agent kurulumu ve servis durum kontrolü.
      
 2. **Ağ Haberleşme Testi**
