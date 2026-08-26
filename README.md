@@ -19,10 +19,11 @@ Debian tabanlı sunucumda Wazuh Agent entegrasyonu, tehdit simülasyonu, log tri
 4. **Zamanlanmış Görev Kontrolü**
    * crontab ve cron dizinlerinin persistence amacıyla inceleme
     
-5.**Sistem Temizliği ve Fabrika Ayarlarına Dönüş**
+5. **Sistem Temizliği ve Fabrika Ayarlarına Dönüş**
 
 ------------------------------------------------------------------
 Evet başlıyoruz
+
 ### GPG Anahtarını ekledim.
 curl -s https://packages.wazuh.com/key/GPG-KEY-WAZUH | sudo gpg --dearmor -o /usr/share/keyrings/wazuh.gpg
 
@@ -60,7 +61,7 @@ sudo grep -i "failed" /var/log/auth.log | tail -n 10
 sudo crontab -e
 
 ### En alt satıra her dakika root yetkisiyle arkada çalışacak persistence senaryosu.
-* * * * * /bin/bash -c 'echo "Suspicious persistence test" >> /tmp/persistence_test.log'
+"* * * * *" /bin/bash -c 'echo "Suspicious persistence test" >> /tmp/persistence_test.log'
 
 ### Çalışıp çalışmadığını kontrol ediyorum Syslog.
 sudo grep -i "CRON" /var/log/syslog | tail -n 5
